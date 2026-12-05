@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "cz.risa.maceboost.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "LivingEntityDropMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
